@@ -49,7 +49,7 @@ export default {
                             id:result.id,
                             nome:result.nome,
                             level:result.level
-                        },'segredo',{ expiresIn:'1h' })
+                        },process.env.loginKey,{ expiresIn:'1h' })
 
                         return res.status(200).send({
                             token:token,

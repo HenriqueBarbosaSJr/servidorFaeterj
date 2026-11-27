@@ -84,7 +84,7 @@ export default {
             await db('produtos')
                     .where({ codpro })
                     .del();
-            return res.status(201).send();
+            return res.status(200).send();
         } catch (error) {
             return res.status(400).json( {erro:'400 Bad Request - Erro ao deletar produtos!!'})
         }
